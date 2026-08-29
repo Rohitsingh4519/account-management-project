@@ -1,0 +1,18 @@
+# Frontend
+account-frontend/node_modules/
+account-frontend/dist/
+
+# Backend
+accountmanagement/target/
+
+# Environment files
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
